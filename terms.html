@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=/fitup-privacy/terms/">
+    <noscript><meta http-equiv="refresh" content="0; url=/fitup-privacy/terms/"></noscript>
     <title>Fitup 이용약관 - Redirecting...</title>
     <script>
         // 브라우저 언어에 따라 적절한 약관 페이지로 리다이렉트
@@ -16,6 +16,8 @@
                 window.location.href = basePath + 'ja/';
             } else if (lang.startsWith('es')) {
                 window.location.href = basePath + 'es/';
+            } else if (lang.startsWith('vi')) {
+                window.location.href = basePath + 'vi/';
             } else {
                 window.location.href = basePath; // 한국어 기본
             }
